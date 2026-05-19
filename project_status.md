@@ -1,12 +1,27 @@
 # プロジェクト進捗状況
 
 ## 完了した作業
-- ✅ プロジェクトフォルダ作成：`C:\Users\lc5\.claude\projects\Editor Tool for Hardcover`
 - ✅ CLAUDE.md の作成
+- ✅ プロジェクトフォルダの構造を作成
+  - `src/` - メインソースコード（word_processor, excel_processor, index_generator, formatter, utils）
+  - `tests/` - テストコード（各機能別）
+  - `data/` - テスト用データ（sample_documents, sample_glossaries, expected_outputs）
+  - `docs/` - ドキュメント
+  - `config/` - 設定ファイル
+  - `output/` - 出力結果（.gitignore対象）
+- ✅ Python パッケージ構造を整備（各ディレクトリに __init__.py を配置）
+- ✅ .gitignore を設定（Python, IDE, OS, 出力フォルダを除外）
+- ✅ FOLDER_STRUCTURE.md を作成（構造説明と開発フロー）
 
 ## 次に実施すること（優先順位順）
-1. **プロジェクトフォルダの構造を作る**
-   - 各役割の部品（Word処理、Excel処理、索引作成など）を整理するフォルダを作成予定
+1. **開発環境をセットアップする**
+   - `requirements.txt` に依存ライブラリを記録（python-docx, openpyxl など）
+   - `setup.py` でパッケージ構成を定義
+   - 仮想環境を作成してインストール
+
+2. **最初の機能実装計画を立てる**
+   - Word文書の読み込み機能（word_processor）から開始
+   - 最初のテストコードを作成
 
 ## プロジェクト概要
 - **目的**: 日本語で書かれた文字原稿を整理し、印刷所へ入稿できる形式にする
